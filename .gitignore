@@ -16,3 +16,5 @@ target/
 
  .idea/
 
+
+spring-boot-quickstart/src/main/resources/aliyun-oss.properties

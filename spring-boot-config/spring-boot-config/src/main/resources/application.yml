@@ -1,0 +1,8 @@
+server:
+  port: 8081
+
+team:
+  leader: "lgh"
+  phone: "18706253125"
+  age: 3
+  createDate: "2019-09-01"

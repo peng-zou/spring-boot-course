@@ -1,2 +1,9 @@
 server:
-  port: 8888
+  port: 8889
+
+team:
+  leader: "mqxu"
+  phone: "15252339374"
+  age: 9
+  createDate: "2019-09-09"
+
